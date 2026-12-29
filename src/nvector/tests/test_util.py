@@ -72,7 +72,7 @@ assert_allclose = partial(_assert_allclose, atol=1e-15)
         ),
         (
             ("euref89", "etrs89", 19),
-            Ellipsoid(a=6378137.0, f=298.257222101, name="ETRS89 / EUREF89"),
+            Ellipsoid(a=6378137.0, f=1.0 / 298.257222101, name="ETRS89 / EUREF89"),
         ),
         (("ngo1948", 20), Ellipsoid(a=6377492.0176, f=1 / 299.15281285, name="NGO1948")),
     ],

@@ -82,7 +82,7 @@ ELLIPSOID = {
     16: Ellipsoid(a=6378135.0, f=1.0 / 298.26, name="WGS 72"),
     17: Ellipsoid(a=6378206.4, f=1.0 / 294.9786982138, name="Clarke 1866 / NAD27"),
     18: Ellipsoid(a=6378137.0, f=1.0 / 298.257223563, name="GRS80 / WGS84 / NAD83"),
-    19: Ellipsoid(a=6378137.0, f=298.257222101, name="ETRS89 / EUREF89"),
+    19: Ellipsoid(a=6378137.0, f=1.0 / 298.257222101, name="ETRS89 / EUREF89"),
     20: Ellipsoid(a=6377492.0176, f=1 / 299.15281285, name="NGO1948"),
 }
 """Dictionary enumeration of supported ellipsoids. Synonyms are partitioned by "/" characters"""
